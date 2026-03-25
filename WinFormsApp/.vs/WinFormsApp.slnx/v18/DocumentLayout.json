@@ -1,33 +1,33 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\",
+  "WorkspaceRootPath": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8B9752AB-D03D-4B7B-90DA-264D69CE6208}|Traning\\Traning.vbproj|c:\\users\\masaaki atake\\source\\repos\\winformsapp\\traning\\helloworld.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{8B9752AB-D03D-4B7B-90DA-264D69CE6208}|Traning\\Traning.vbproj|c:\\users\\masaaki atake\\source\\repos\\training\\winformsapp\\traning\\helloworld.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{8B9752AB-D03D-4B7B-90DA-264D69CE6208}|Traning\\Traning.vbproj|solutionrelative:traning\\helloworld.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B9752AB-D03D-4B7B-90DA-264D69CE6208}|Traning\\Traning.vbproj|c:\\users\\masaaki atake\\source\\repos\\winformsapp\\traning\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{8B9752AB-D03D-4B7B-90DA-264D69CE6208}|Traning\\Traning.vbproj|c:\\users\\masaaki atake\\source\\repos\\training\\winformsapp\\traning\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{8B9752AB-D03D-4B7B-90DA-264D69CE6208}|Traning\\Traning.vbproj|solutionrelative:traning\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{89452034-0CEE-1359-7FE1-F66A7774BF5A}|WinFormsApp\\WinFormsApp.vbproj|c:\\users\\masaaki atake\\source\\repos\\winformsapp\\winformsapp\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{89452034-0CEE-1359-7FE1-F66A7774BF5A}|WinFormsApp\\WinFormsApp.vbproj|c:\\users\\masaaki atake\\source\\repos\\training\\winformsapp\\winformsapp\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{89452034-0CEE-1359-7FE1-F66A7774BF5A}|WinFormsApp\\WinFormsApp.vbproj|solutionrelative:winformsapp\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{89452034-0CEE-1359-7FE1-F66A7774BF5A}|WinFormsApp\\WinFormsApp.vbproj|c:\\users\\masaaki atake\\source\\repos\\winformsapp\\winformsapp\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{89452034-0CEE-1359-7FE1-F66A7774BF5A}|WinFormsApp\\WinFormsApp.vbproj|c:\\users\\masaaki atake\\source\\repos\\training\\winformsapp\\winformsapp\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{89452034-0CEE-1359-7FE1-F66A7774BF5A}|WinFormsApp\\WinFormsApp.vbproj|solutionrelative:winformsapp\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B9752AB-D03D-4B7B-90DA-264D69CE6208}|Traning\\Traning.vbproj|c:\\users\\masaaki atake\\source\\repos\\winformsapp\\traning\\helloworld.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{8B9752AB-D03D-4B7B-90DA-264D69CE6208}|Traning\\Traning.vbproj|c:\\users\\masaaki atake\\source\\repos\\training\\winformsapp\\traning\\helloworld.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{8B9752AB-D03D-4B7B-90DA-264D69CE6208}|Traning\\Traning.vbproj|solutionrelative:traning\\helloworld.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{89452034-0CEE-1359-7FE1-F66A7774BF5A}|WinFormsApp\\WinFormsApp.vbproj|c:\\users\\masaaki atake\\source\\repos\\winformsapp\\winformsapp\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{89452034-0CEE-1359-7FE1-F66A7774BF5A}|WinFormsApp\\WinFormsApp.vbproj|c:\\users\\masaaki atake\\source\\repos\\training\\winformsapp\\winformsapp\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{89452034-0CEE-1359-7FE1-F66A7774BF5A}|WinFormsApp\\WinFormsApp.vbproj|solutionrelative:winformsapp\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{89452034-0CEE-1359-7FE1-F66A7774BF5A}|WinFormsApp\\WinFormsApp.vbproj|c:\\users\\masaaki atake\\source\\repos\\winformsapp\\winformsapp\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{89452034-0CEE-1359-7FE1-F66A7774BF5A}|WinFormsApp\\WinFormsApp.vbproj|c:\\users\\masaaki atake\\source\\repos\\training\\winformsapp\\winformsapp\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{89452034-0CEE-1359-7FE1-F66A7774BF5A}|WinFormsApp\\WinFormsApp.vbproj|solutionrelative:winformsapp\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     }
   ],
@@ -44,24 +44,23 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Application.Designer.vb",
-              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\Traning\\My Project\\Application.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\Traning\\My Project\\Application.Designer.vb",
               "RelativeDocumentMoniker": "Traning\\My Project\\Application.Designer.vb",
-              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\Traning\\My Project\\Application.Designer.vb",
+              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\Traning\\My Project\\Application.Designer.vb",
               "RelativeToolTip": "Traning\\My Project\\Application.Designer.vb",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-03-23T11:36:27.436Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T11:36:27.436Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "HelloWorld.vb",
-              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\Traning\\HelloWorld.vb",
+              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\Traning\\HelloWorld.vb",
               "RelativeDocumentMoniker": "Traning\\HelloWorld.vb",
-              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\Traning\\HelloWorld.vb",
+              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\Traning\\HelloWorld.vb",
               "RelativeToolTip": "Traning\\HelloWorld.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABLAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-03-23T11:23:24.959Z",
               "EditorCaption": ""
@@ -70,9 +69,9 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "HelloWorld.vb [\u30C7\u30B6\u30A4\u30F3]",
-              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\Traning\\HelloWorld.vb",
+              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\Traning\\HelloWorld.vb",
               "RelativeDocumentMoniker": "Traning\\HelloWorld.vb",
-              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\Traning\\HelloWorld.vb [\u30C7\u30B6\u30A4\u30F3]",
+              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\Traning\\HelloWorld.vb [\u30C7\u30B6\u30A4\u30F3]",
               "RelativeToolTip": "Traning\\HelloWorld.vb [\u30C7\u30B6\u30A4\u30F3]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-03-23T11:22:04.382Z",
@@ -82,22 +81,21 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Form2.vb",
-              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\WinFormsApp\\Form2.vb",
+              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\WinFormsApp\\Form2.vb",
               "RelativeDocumentMoniker": "WinFormsApp\\Form2.vb",
-              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\WinFormsApp\\Form2.vb",
+              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\WinFormsApp\\Form2.vb",
               "RelativeToolTip": "WinFormsApp\\Form2.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-03-20T07:30:58.889Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-20T07:30:58.889Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Form2.vb [\u30C7\u30B6\u30A4\u30F3]",
-              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\WinFormsApp\\Form2.vb",
+              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\WinFormsApp\\Form2.vb",
               "RelativeDocumentMoniker": "WinFormsApp\\Form2.vb",
-              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\WinFormsApp\\Form2.vb [\u30C7\u30B6\u30A4\u30F3]",
+              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\WinFormsApp\\Form2.vb [\u30C7\u30B6\u30A4\u30F3]",
               "RelativeToolTip": "WinFormsApp\\Form2.vb [\u30C7\u30B6\u30A4\u30F3]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-03-19T11:49:24.042Z",
@@ -107,22 +105,21 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Form1.vb",
-              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\WinFormsApp\\Form1.vb",
+              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\WinFormsApp\\Form1.vb",
               "RelativeDocumentMoniker": "WinFormsApp\\Form1.vb",
-              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\WinFormsApp\\Form1.vb",
+              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\WinFormsApp\\Form1.vb",
               "RelativeToolTip": "WinFormsApp\\Form1.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-03-19T10:41:49.187Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-19T10:41:49.187Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "Form1.vb [\u30C7\u30B6\u30A4\u30F3]",
-              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\WinFormsApp\\Form1.vb",
+              "DocumentMoniker": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\WinFormsApp\\Form1.vb",
               "RelativeDocumentMoniker": "WinFormsApp\\Form1.vb",
-              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\WinFormsApp\\Form1.vb [\u30C7\u30B6\u30A4\u30F3]",
+              "ToolTip": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\WinFormsApp\\Form1.vb [\u30C7\u30B6\u30A4\u30F3]",
               "RelativeToolTip": "WinFormsApp\\Form1.vb [\u30C7\u30B6\u30A4\u30F3]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-03-19T10:39:09.937Z",

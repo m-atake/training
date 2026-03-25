@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\Traning\\Traning.vbproj",
+      "projectUniqueName": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\Traning\\Traning.vbproj",
       "projectName": "Traning",
-      "projectPath": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\Traning\\Traning.vbproj",
+      "projectPath": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\Traning\\Traning.vbproj",
       "packagesPath": "C:\\Users\\masaaki atake\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\masaaki atake\\source\\repos\\WinFormsApp\\Traning\\obj\\",
+      "outputPath": "C:\\Users\\masaaki atake\\source\\repos\\training\\WinFormsApp\\Traning\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\masaaki atake\\AppData\\Roaming\\NuGet\\NuGet.Config",
