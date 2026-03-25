@@ -1,0 +1,16 @@
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\obj\Debug\net10.0-windows\Traning.HelloWorld.resources
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\obj\Debug\net10.0-windows\Traning.vbproj.GenerateResource.cache
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\obj\Debug\net10.0-windows\Traning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\obj\Debug\net10.0-windows\Traning.AssemblyInfoInputs.cache
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\obj\Debug\net10.0-windows\Traning.AssemblyInfo.vb
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\obj\Debug\net10.0-windows\Traning.vbproj.CoreCompileInputs.cache
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\bin\Debug\net10.0-windows\Traning.exe
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\bin\Debug\net10.0-windows\Traning.deps.json
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\bin\Debug\net10.0-windows\Traning.runtimeconfig.json
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\bin\Debug\net10.0-windows\Traning.dll
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\bin\Debug\net10.0-windows\Traning.pdb
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\obj\Debug\net10.0-windows\Traning.dll
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\obj\Debug\net10.0-windows\refint\Traning.dll
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\obj\Debug\net10.0-windows\Traning.pdb
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\obj\Debug\net10.0-windows\Traning.genruntimeconfig.cache
+C:\Users\masaaki atake\source\repos\WinFormsApp\Traning\obj\Debug\net10.0-windows\ref\Traning.dll
